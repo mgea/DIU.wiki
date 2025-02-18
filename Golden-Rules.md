@@ -1,7 +1,8 @@
 Golden Rules
 
-## Shneiderman’s Eight Golden Rules Will Help You Design Better Interfaces [link](https://www.interaction-design.org/literature/article/shneiderman-s-eight-golden-rules-will-help-you-design-better-interfaces)
+## Shneiderman’s Eight Golden Rules Will Help You Design Better Interfaces 
 
+[link](https://www.interaction-design.org/literature/article/shneiderman-s-eight-golden-rules-will-help-you-design-better-interfaces)
 
 
 1. Consistency
