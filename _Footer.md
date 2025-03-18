@@ -2,4 +2,4 @@
 
 Wiki: Diseño de Interfaces de Usuario <br>
 ETSI Informática y Telecomunicación, Universidad de Granada <br>
-CC BYNCSA Miguel Gea, 2023-25 
+CC BYNCSA [Miguel Gea](https://mgea.github.io/about), 2023-25 
