@@ -19,6 +19,57 @@
 * [Checkbox](https://www.uiguideline.com/components/checkbox)
 * [Radio](https://www.uiguideline.com/components/radio)
 
+## Data Display
+* [Calendar](https://www.uiguideline.com/components/calendar)
+* [Table](https://www.uiguideline.com/components/table)
+* [Accordion](https://www.uiguideline.com/components)
+* [Carousel](https://www.uiguideline.com/components/carousel)
+* [Card](https://www.uiguideline.com/components/card)
+* [Collapse](https://www.uiguideline.com/components)
+
+
+## Inputs
+* [Search](https://www.uiguideline.com/components/search)
+* [Number Input](https://www.uiguideline.com/components/number-input)
+* [Text Input](https://www.uiguideline.com/components/text-input)
+* [Textarea](https://www.uiguideline.com/components/textarea)
+* [File Uploader](https://www.uiguideline.com/components/file-uploader)
+* [Date Picker](https://www.uiguideline.com/components/date-picker)
+* [Select](https://www.uiguideline.com/components/select)
+* [Combobox](https://www.uiguideline.com/components/combobox)
+
+## Loaders
+* [Spinner](https://www.uiguideline.com/components/spinner)
+* [Progress Bar](https://www.uiguideline.com/components/progress-bar)
+* [Skeleton](https://www.uiguideline.com/components/skeleton)
+
+## Navigation
+* [Breadcrumbs](https://www.uiguideline.com/components/breadcrumbs)
+* [Pagination](https://www.uiguideline.com/components/pagination)
+* [Link](https://www.uiguideline.com/components/link)
+* [Tabs](https://www.uiguideline.com/components)
+* [Stepper](https://www.uiguideline.com/components/stepper)
+* [Menu](https://www.uiguideline.com/components/menu)
+* [Sidebar](https://www.uiguideline.com/components)
+
+## Notifications
+[Alert](https://www.uiguideline.com/components/alert)
+[Toast](https://www.uiguideline.com/components/toast)
+[Inline Alert](https://www.uiguideline.com/components)
+
+## Overlays
+* [Modal](https://www.uiguideline.com/components/modal)
+* [Tooltip](https://www.uiguideline.com/components/tooltip)
+* [Popover](https://www.uiguideline.com/components/popover)
+
+## States
+* [Empty State](https://www.uiguideline.com/components/empty-state)
+* [Error State](https://www.uiguideline.com/components)
+* [Success State](https://www.uiguideline.com/components)
+
+## Social Links
+* [X (Twitter)](https://x.com/uiguideline)
+* [Instagram](https://www.instagram.com/ui.guideline)
 
 
 
