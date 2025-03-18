@@ -53,9 +53,9 @@
 * [Sidebar](https://www.uiguideline.com/components)
 
 ## Notifications
-[Alert](https://www.uiguideline.com/components/alert)
-[Toast](https://www.uiguideline.com/components/toast)
-[Inline Alert](https://www.uiguideline.com/components)
+* [Alert](https://www.uiguideline.com/components/alert)
+* [Toast](https://www.uiguideline.com/components/toast)
+* [Inline Alert](https://www.uiguideline.com/components)
 
 ## Overlays
 * [Modal](https://www.uiguideline.com/components/modal)
