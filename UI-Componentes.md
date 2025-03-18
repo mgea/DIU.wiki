@@ -9,6 +9,8 @@
 * [Toggle Button](https://www.uiguideline.com/components/toggle-button)
 * [Button](https://www.uiguideline.com/components/button)
 
+* [Floating Button (Floating Action Button or FAB)](https://www.nngroup.com/articles/ui-elements-glossary/#Floating-Button)
+
 
 
 ## Controls
