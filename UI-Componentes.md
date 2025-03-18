@@ -56,12 +56,6 @@
 * [SideSheet Drawer](https://www.nngroup.com/articles/ui-elements-glossary/#Side-Sheet)
 
 
-### Sidesheet Drawer 
-
-* SideSheet Drawer - https://www.nngroup.com/articles/ui-elements-glossary/#Side-Sheet
-![sidesheet drawer](https://media.nngroup.com/media/editor/2025/02/19/side-sheet.jpg)
-
-
 ## Notifications
 * [Alert](https://www.uiguideline.com/components/alert)
 * [Toast](https://www.uiguideline.com/components/toast)
