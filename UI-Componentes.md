@@ -50,10 +50,25 @@
 * [Tabs](https://www.nngroup.com/articles/ui-elements-glossary/#Tab-Bar)
 * [Stepper](https://www.uiguideline.com/components/stepper)
 * [Menu](https://www.uiguideline.com/components/menu)
+
+### Menubar 
+
+
+* menubar - https://www.nngroup.com/articles/ui-elements-glossary/#Menu-Bar 
+
+![](https://media.nngroup.com/media/editor/2025/02/19/menu-bar.jpg)
+
 * [Sidebar](https://www.uiguideline.com/components/sidebar)
 * [SideSheet Drawer](https://www.nngroup.com/articles/ui-elements-glossary/#Side-Sheet)
 
+### Sidebar](https://www.uiguideline.com/components/sidebar
+* Sidebar - https://www.uiguideline.com/components/sidebar
+
+
+
 ### Sidesheet Drawer 
+
+* SideSheet Drawer - https://www.nngroup.com/articles/ui-elements-glossary/#Side-Sheet
 ![sidesheet drawer](https://media.nngroup.com/media/editor/2025/02/19/side-sheet.jpg)
 
 
