@@ -22,7 +22,7 @@
 ## Data Display
 * [Calendar](https://www.uiguideline.com/components/calendar)
 * [Table](https://www.uiguideline.com/components/table)
-* [Accordion](https://www.uiguideline.com/components)
+* [Accordion](https://www.nngroup.com/articles/ui-elements-glossary/#Accordion)
 * [Carousel](https://www.uiguideline.com/components/carousel)
 * [Card](https://www.uiguideline.com/components/card)
 * [Collapse](https://www.uiguideline.com/components)
@@ -47,10 +47,15 @@
 * [Breadcrumbs](https://www.uiguideline.com/components/breadcrumbs)
 * [Pagination](https://www.uiguideline.com/components/pagination)
 * [Link](https://www.uiguideline.com/components/link)
-* [Tabs](https://www.uiguideline.com/components)
+* [Tabs](https://www.nngroup.com/articles/ui-elements-glossary/#Tab-Bar)
 * [Stepper](https://www.uiguideline.com/components/stepper)
 * [Menu](https://www.uiguideline.com/components/menu)
-* [Sidebar](https://www.uiguideline.com/components)
+* [Sidebar](https://www.uiguideline.com/components/sidebar)
+* [SideSheet Drawer](https://www.nngroup.com/articles/ui-elements-glossary/#Side-Sheet)
+
+### Sidesheet Drawer 
+![sidesheet drawer](https://media.nngroup.com/media/editor/2025/02/19/side-sheet.jpg)
+
 
 ## Notifications
 * [Alert](https://www.uiguideline.com/components/alert)
