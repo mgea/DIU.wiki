@@ -1,5 +1,5 @@
 ![](https://github.com/mgea/DIU/blob/master/img/logo_diu25_mini.png)
 
-Diseño de Interfaces de Usuario
-ETSI Informática y Telecomunicación, Universidad de Granada
+Diseño de Interfaces de Usuario <br>
+ETSI Informática y Telecomunicación, Universidad de Granada <br>
 CC BYNCSA Miguel Gea, 2023-25 
