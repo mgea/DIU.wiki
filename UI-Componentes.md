@@ -73,4 +73,13 @@
 
 
 
-Ref: https://www.uiguideline.com/components
+----
+
+
+Referencias: 
+
+Principal:
+* UI Guidelines - https://www.uiguideline.com/components
+
+Complementarias:
+* NN User-Interface Elements: Glossary - https://www.nngroup.com/articles/ui-elements-glossary/
