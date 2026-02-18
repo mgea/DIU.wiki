@@ -8,7 +8,7 @@
 ## Factor Humano: ejemplos 
 
 * [el pedal de hombre muerto](https://eeesa.com/es/el-pedal-de-hombre-muerto-seguridad-anti-accidentes/)
-  * [Caso accidente curva A Grandeira, Santiago 2013](https://www.youtube.com/watch?v=LiRqk_w8igQ)
+  * [Caso accidente curva A Grandeira, Santiago 2013](https://www.youtube.com/watch?v=LiRqk_w8igQ) / [historia](https://es.wikipedia.org/wiki/Accidente_ferroviario_de_Santiago_de_Compostela)
 
 * 
 
