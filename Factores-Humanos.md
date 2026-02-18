@@ -10,9 +10,9 @@
 * [el pedal de hombre muerto](https://eeesa.com/es/el-pedal-de-hombre-muerto-seguridad-anti-accidentes/)
   * [Caso accidente curva A Grandeira, Santiago 2013](https://www.youtube.com/watch?v=LiRqk_w8igQ) / [historia](https://es.wikipedia.org/wiki/Accidente_ferroviario_de_Santiago_de_Compostela)
 
+* [Pit Stop de Felipe Massa en el Gran Premio de Singapur 2008 ](https://www.racefans.net/2008/09/28/felipe-massas-pit-lane-disaster-video/)
+
 * 
-
-
 
 
 Libro: 
