@@ -5,12 +5,12 @@
 - John Manoogian (2016) The Cognitive Bias Codex https://en.wikipedia.org/wiki/File:The_Cognitive_Bias_Codex_-_180+_biases,_designed_by_John_Manoogian_III_(jm3).png 
 
 
-
-![alt](url)
-
 ## Factor Humano: ejemplos 
 
+* [el pedal de hombre muerto](https://eeesa.com/es/el-pedal-de-hombre-muerto-seguridad-anti-accidentes/)
+  * [Caso accidente](https://www.youtube.com/watch?v=LiRqk_w8igQ)
 
+* 
 
 
 
