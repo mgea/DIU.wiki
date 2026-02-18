@@ -6,11 +6,11 @@ Don Norman, the “Father of User Experience,” pioneered user and [human-cente
 
 His bestselling book “The Design of Everyday Things” introduced many foundational [UX design](https://www.interaction-design.org/literature/topics/ux-design) principles.
 
-<img src="https://media.shortform.com/covers/png/the-design-of-everyday-things-cover@8x.png"  height="200">
+<img src="https://media.shortform.com/covers/png/the-design-of-everyday-things-cover@8x.png"  height="200"> <img src="https://m.media-amazon.com/images/I/71fg2WY921L.jpg"  height="200">
 
  [link](https://dl.icdst.org/pdfs/files4/4bb8d08a9b309df7d86e62ec4056ceef.pdf)
 
-<img src="https://m.media-amazon.com/images/I/71fg2WY921L.jpg"  height="200">
+
 
 
 Ref: https://www.interaction-design.org/literature/topics/don-norman
