@@ -1,10 +1,6 @@
-# HCI Human Computer Interaction 
-
-Human-computer interaction (HCI) is a multidisciplinary field of study focusing on the design of computer technology and. In particular, the interaction between humans and computing systems. 
+**Human-computer interaction** (HCI) is a multidisciplinary field of study focusing on the design of computer technology and. In particular, the interaction between humans and computing systems. 
 
 ![HCI](https://www.cs.cityu.edu.hk/-/media/project/cityuhk/academic/cs/files/2023-06/hci1.png)
-
-
 
 
 ## Evolución de HCI -> UX 
